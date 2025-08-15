@@ -1,1 +1,12 @@
 partner list
+
+The following companies are partners of MegaCorp:
+
+- Apple
+- Google
+- Microsoft
+- Oracle
+- Red Hat
+- SAP
+- Sun Microsystems
+- VMware
