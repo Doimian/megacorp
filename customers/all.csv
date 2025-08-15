@@ -1,10 +1,1 @@
-alex,smith,google,manager
-
-bob,johnson,apple,manager
-
-
-
-bob,johnson,apple,manager
-charlie,johnson,microsoft,manager
-charlie,johnson,microsoft,manager
-dave,jones,microsoft,manager
+first_name,last_name,company,title
